@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Special Delivery</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-lock" data-page="lock">
+  <!-- قلوب خلفية عائمة -->
+  <div class="floating-hearts-bg" id="floating-hearts-bg"></div>
+
+  <main class="lock-container fade-in-up">
+    <!-- أيقونة القفل العلوية -->
+    <div class="lock-badge" id="lock-badge">
+      <svg id="icon-locked" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+      </svg>
+      <svg id="icon-unlocked" class="hidden" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+        <path d="M7 11V7a5 5 0 0 1 9.9-1"></path>
+      </svg>
+    </div>
+
+    <!-- العنوان -->
+    <h1 class="serif-title lock-title" id="lock-title">A Special Delivery</h1>
+    <p class="tracked-subtitle" id="lock-subtitle">FOR Nour 3eny</p>
+
+    <!-- مرحلة إدخال الرقم السري -->
+    <div id="keypad-stage" class="keypad-stage">
+      <div class="pin-boxes" id="pin-boxes">
+        <div class="pin-box" data-index="0"></div>
+        <div class="pin-box" data-index="1"></div>
+        <div class="pin-box" data-index="2"></div>
+        <div class="pin-box" data-index="3"></div>
+      </div>
+
+      <p class="pin-hint" id="pin-hint">ENTER OUR SPECIAL DATE (DDMM)</p>
+
+      <div class="keypad-card">
+        <div class="keypad-grid">
+          <button type="button" class="key-btn" data-key="1">1</button>
+          <button type="button" class="key-btn" data-key="2">2</button>
+          <button type="button" class="key-btn" data-key="3">3</button>
+          <button type="button" class="key-btn" data-key="4">4</button>
+          <button type="button" class="key-btn" data-key="5">5</button>
+          <button type="button" class="key-btn" data-key="6">6</button>
+          <button type="button" class="key-btn" data-key="7">7</button>
+          <button type="button" class="key-btn" data-key="8">8</button>
+          <button type="button" class="key-btn" data-key="9">9</button>
+          <button type="button" class="key-btn key-action" id="key-backspace" aria-label="Delete">⌫</button>
+          <button type="button" class="key-btn" data-key="0">0</button>
+          <button type="button" class="key-btn key-submit" id="key-submit" aria-label="Unlock">
+            <span>❤</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- مرحلة الفتح (Key to my heart / Welcome, my love.) -->
+    <div id="unlocked-stage" class="unlocked-stage hidden">
+      <div class="welcome-card">
+        <div class="welcome-heart-circle">
+          <span>❤</span>
+        </div>
+        <p class="welcome-text">Welcome, my love.</p>
+      </div>
+      <a href="intro.html" class="continue-heart-btn" id="enter-site-btn" aria-label="Continue">❤</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

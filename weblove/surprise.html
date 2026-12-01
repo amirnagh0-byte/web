@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year , Nour 3eny — One Last Thing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-surprise" data-page="surprise">
+  <!-- قلوب الاحتفال المتصاعدة -->
+  <div class="floating-hearts-bg celebration-hearts" id="floating-hearts-bg"></div>
+
+  <main class="surprise-container">
+    <!-- مرحلة التمهيد (ONE LAST THING...) -->
+    <p class="tracked-subtitle one-last-thing" id="one-last-thing">ONE LAST THING...</p>
+
+    <!-- مرحلة الكشف النهائي -->
+    <div class="final-reveal hidden" id="final-reveal">
+      <h1 class="serif-title final-title">Happy New Year,<br />Nour 3eny.</h1>
+
+      <div class="final-photo-ring">
+        <img src="assets/images/final-photo.jpeg" alt="Nour 3eny" class="final-photo-img" />
+      </div>
+
+      <p class="final-date">December 2</p>
+
+      <div class="final-nav-links">
+        <a href="birthday.html" class="back-link">← Back to Our Story</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- مشغل الأغنية العائم بالأسفل -->
+  <div class="music-pill" dir="ltr">
+    <span class="music-note">♫</span>
+    <span class="music-title">A Special Song For You</span>
+    <button type="button" class="music-toggle-btn" id="music-toggle-btn" aria-label="Play or Pause">❚❚</button>
+    <span class="music-timer" id="music-timer">00:00</span>
+  </div>
+
+  <audio id="bg-music" src="assets/audio/song.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

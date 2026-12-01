@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>النهارده مش زي اي يوم تاني</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page-intro" data-page="intro">
+    <div class="floating-hearts-bg" id="floating-hearts-bg"></div>
+
+    <main class="intro-center">
+      <p class="intro-subtext" id="intro-line-1">النهارده مش زي اي يوم تاني</p>
+      <h1 class="intro-maintext" id="intro-line-2">
+        زي النهارده عرفنا بعض <span class="pink-heart">🩷</span>
+      </h1>
+      <a href="birthday.html" class="intro-skip-link" id="intro-next-btn"
+        >ادخلي شوفي هديتك ←</a
+      >
+    </main>
+
+    <!-- مشغل الأغنية العائم بالأسفل -->
+    <div class="music-pill" dir="ltr">
+      <span class="music-note">♫</span>
+      <span class="music-title">A Special Song For You</span>
+      <button
+        type="button"
+        class="music-toggle-btn"
+        id="music-toggle-btn"
+        aria-label="Play or Pause"
+      >
+        ❚❚
+      </button>
+      <span class="music-timer" id="music-timer">00:00</span>
+    </div>
+
+    <!-- مسار الأغنية -->
+    <audio
+      id="bg-music"
+      src="assets/audio/song.mp3"
+      loop
+      preload="auto"
+    ></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>

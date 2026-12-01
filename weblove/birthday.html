@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year, Nour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-main" data-page="birthday">
+  <div class="floating-hearts-bg" id="floating-hearts-bg"></div>
+
+  <!-- القسم الأول: الهيرو + القلب التفاعلي المكون من النقاط -->
+  <section class="hero-section">
+    <div class="hero-header reveal">
+      <h1 class="serif-title hero-title">Happy New Year,<br />Nour</h1>
+      <p class="tracked-subtitle">SCROLL TO BEGIN</p>
+    </div>
+
+    <div class="dot-heart-wrapper reveal">
+      <canvas id="heart-matrix-canvas" width="460" height="360"></canvas>
+    </div>
+  </section>
+
+  <!-- القسم الثاني: قصتنا وذكرياتنا (Our Story) -->
+  <section class="story-section" id="our-story">
+    <div class="section-header reveal">
+      <h2 class="serif-title section-title">Our Story <span class="pink-heart">🩷</span></h2>
+      <p class="section-subtitle">Every moment we share becomes a memory I'll treasure forever.</p>
+    </div>
+
+    <div class="memories-list">
+      <!-- ذكرى 1 -->
+      <article class="memory-row reveal">
+        <div class="memory-text" dir="rtl">
+          <p class="arabic-memory-caption">
+أول لحظه<span class="pink-heart">🩷</span>
+          </p>
+          <span class="accent-line"></span>
+        </div>
+        <div class="memory-photo-card">
+          <img src="assets/images/memory-1.jpeg" alt="Memory 1" loading="lazy" />
+        </div>
+      </article>
+
+      <!-- ذكرى 2 -->
+      <article class="memory-row reverse reveal">
+        <div class="memory-photo-card">
+          <img src="assets/images/memory-2.jpeg" alt="Memory 2" loading="lazy" />
+        </div>
+        <div class="memory-text" dir="rtl">
+          <span class="memory-tag">SWEET MOMENT</span>
+          <p class="arabic-memory-caption">
+            اول مره و كنت عايز اللحظه دي متخلصش و كنت عايزك تعرفي قد ايه انا بحبك ❤️
+          </p>
+          <span class="accent-line"></span>
+        </div>
+      </article>
+
+      <!-- ذكرى 3 -->
+      <article class="memory-row reveal">
+        <div class="memory-text" dir="rtl">
+          <span class="memory-tag">UNIVERSITY DAYS</span>
+          <p class="arabic-memory-caption">
+اول هديه          </p>
+          <span class="accent-line"></span>
+        </div>
+        <div class="memory-photo-card">
+          <img src="assets/images/memory-3.jpeg" alt="Memory 3" loading="lazy" />
+        </div>
+      </article>
+
+      <!-- ذكرى 4 -->
+      <article class="memory-row reverse reveal">
+        <div class="memory-photo-card">
+          <img src="assets/images/memory-4.jpeg" alt="Memory 4" loading="lazy" />
+        </div>
+        <div class="memory-text">
+          <span class="memory-tag">OUR FIRST REAL DATE</span>
+          <h3 class="serif-memory-title">Crazy day with you</h3>
+          <span class="accent-line"></span>
+        </div>
+      </article>
+
+      <!-- ذكرى 5 -->
+      <article class="memory-row reveal">
+        <div class="memory-text">
+          <span class="memory-tag">ONE FAVORITE PLACE</span>
+          <h3 class="serif-memory-title">Every memory is a treasure.</h3>
+          <span class="accent-line"></span>
+        </div>
+        <div class="memory-photo-card">
+          <img src="assets/images/memory-5.jpeg" alt="Memory 5" loading="lazy" />
+        </div>
+      </article>
+
+      <!-- ذكرى 6 -->
+      <article class="memory-row reverse reveal">
+        <div class="memory-photo-card">
+          <img src="assets/images/memory-6.jpeg" alt="Memory 6" loading="lazy" />
+        </div>
+        <div class="memory-text">
+          <span class="memory-tag">THE BEST DAY</span>
+          <h3 class="serif-memory-title">I Like Me with neyno</h3>
+          <span class="accent-line"></span>
+        </div>
+      </article>
+
+      <!-- ذكرى 7 -->
+      <article class="memory-row reveal">
+        <div class="memory-text" dir="rtl">
+          <span class="memory-tag">LAST PLACE WE WENT TOGETHER</span>
+          <p class="arabic-memory-caption">
+أكتر صوره بحبها          </p>
+          <span class="accent-line"></span>
+        </div>
+        <div class="memory-photo-card">
+          <img src="assets/images/memory-7.jpeg" alt="Memory 7" loading="lazy" />
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- القسم الثالث: كروت الخدش التفاعلية (Things I Love About You) -->
+  <section class="scratch-section reveal" id="things-i-love">
+    <div class="section-header">
+      <h2 class="serif-title section-title">Things I Love About You</h2>
+      <p class="tracked-subtitle">SCRATCH THE FOIL TO REVEAL</p>
+    </div>
+
+    <div class="scratch-grid">
+      <!-- كارت الخدش 1 -->
+      <div class="scratch-card">
+        <div class="scratch-secret" dir="rtl">
+          <h3 class="scratch-secret-title">عيونك</h3>
+          <p class="scratch-secret-desc">عيونك من أحلى الحاجات اللي بشوفها كل يوم </p>
+        </div>
+        <canvas class="scratch-canvas"></canvas>
+      </div>
+
+      <!-- كارت الخدش 2 -->
+      <div class="scratch-card">
+        <div class="scratch-secret" dir="rtl">
+          <h3 class="scratch-secret-title">ضحكتك</h3>
+          <p class="scratch-secret-desc">ضحكتك اللي بتنور دنيتي كلها </p>
+        </div>
+        <canvas class="scratch-canvas"></canvas>
+      </div>
+
+      <!-- كارت الخدش 3 -->
+      <div class="scratch-card">
+        <div class="scratch-secret" dir="rtl">
+          <h3 class="scratch-secret-title">قلبك</h3>
+          <p class="scratch-secret-desc">حنيتك وطيبة قلبك اللي مفيش زيهم في الدنيا </p>
+        </div>
+        <canvas class="scratch-canvas"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- القسم الرابع: الظرف والرسالة المكتوبة (A letter from my heart) -->
+  <section class="letter-section reveal" id="heart-letter">
+    <div class="section-header">
+      <h2 class="serif-title section-title">A letter from my heart.</h2>
+      <p class="tracked-subtitle" id="envelope-instruction">TAP THE ENVELOPE TO OPEN</p>
+    </div>
+
+    <div class="envelope-stage">
+      <!-- الظرف المغلق -->
+      <div class="envelope-wrapper" id="envelope-wrapper" role="button" tabindex="0" aria-label="Open Letter">
+        <div class="envelope-body">
+          <div class="envelope-flap-top"></div>
+          <div class="envelope-flap-left"></div>
+          <div class="envelope-flap-right"></div>
+          <div class="envelope-flap-bottom"></div>
+          <div class="envelope-seal">❤</div>
+        </div>
+      </div>
+
+      <!-- ورقة الرسالة بعد الفتح -->
+      <div class="letter-paper hidden" id="letter-paper">
+        <div class="letter-top-badge">❤</div>
+        <p class="letter-typed-text" id="letter-typed-text" dir="rtl"></p>
+        <p class="letter-signature hidden" id="letter-signature">With all my love.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- القسم الخامس: التورتة وزرار الانتقال لصفحة المفاجأة -->
+  <section class="cake-section reveal" id="cake-cta">
+    <div class="cake-illustration" aria-hidden="true">
+      <div class="candle-flame"></div>
+      <div class="candle-stick"></div>
+      <div class="cake-tier-top"></div>
+      <div class="cake-tier-bottom"></div>
+      <div class="cake-plate"></div>
+    </div>
+
+    <h2 class="arabic-cta-title" dir="rtl">دوسي و شوفي المفاجأة بتاعتك</h2>
+
+    <a href="surprise.html" class="surprise-pill-btn" dir="rtl">
+      ادخلي دوسي هنا <span>🩷</span>
+    </a>
+  </section>
+
+  <!-- مشغل الأغنية العائم بالأسفل -->
+  <div class="music-pill" dir="ltr">
+    <span class="music-note">♫</span>
+    <span class="music-title">A Special Song For You</span>
+    <button type="button" class="music-toggle-btn" id="music-toggle-btn" aria-label="Play or Pause">❚❚</button>
+    <span class="music-timer" id="music-timer">00:00</span>
+  </div>
+
+  <audio id="bg-music" src="assets/audio/song.mp4" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
